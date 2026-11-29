@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+# 脱敏规则里有真实主机名/IP，绝不入库
+tools/rules.json

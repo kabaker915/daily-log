@@ -1,0 +1,507 @@
+Nov 29 00:05:01 honeypot CRON[82259]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 00:05:01 honeypot CRON[82259]: pam_unix(cron:session): session closed for user root
+Nov 29 00:15:01 honeypot CRON[82265]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 00:15:01 honeypot CRON[82265]: pam_unix(cron:session): session closed for user root
+Nov 29 00:17:01 honeypot CRON[82269]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 00:17:01 honeypot CRON[82269]: pam_unix(cron:session): session closed for user root
+Nov 29 00:25:01 honeypot CRON[82297]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 00:25:01 honeypot CRON[82297]: pam_unix(cron:session): session closed for user root
+Nov 29 00:35:01 honeypot CRON[82306]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 00:35:01 honeypot CRON[82306]: pam_unix(cron:session): session closed for user root
+Nov 29 00:40:22 honeypot sshd[82326]: error: kex_exchange_identification: banner line contains invalid characters
+Nov 29 00:40:22 honeypot sshd[82326]: banner exchange: Connection from 183.204.62.102 port 14480: invalid format
+Nov 29 00:40:22 honeypot sshd[82327]: Invalid user  from 183.204.62.105 port 14488
+Nov 29 00:40:22 honeypot sshd[82327]: Connection closed by invalid user  183.204.62.105 port 14488 [preauth]
+Nov 29 00:45:01 honeypot CRON[82333]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 00:45:01 honeypot CRON[82333]: pam_unix(cron:session): session closed for user root
+Nov 29 00:53:54 honeypot sshd[82344]: Invalid user ubuntu from 106.12.38.73 port 47118
+Nov 29 00:53:54 honeypot sshd[82344]: Received disconnect from 106.12.38.73 port 47118:11:  [preauth]
+Nov 29 00:53:54 honeypot sshd[82344]: Disconnected from invalid user ubuntu 106.12.38.73 port 47118 [preauth]
+Nov 29 00:55:01 honeypot CRON[82346]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 00:55:01 honeypot CRON[82346]: pam_unix(cron:session): session closed for user root
+Nov 29 01:02:50 honeypot sshd[82352]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 01:02:50 honeypot sshd[82352]: Connection closed by 91.244.168.61 port 37699
+Nov 29 01:03:27 honeypot sshd[82353]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 01:03:27 honeypot sshd[82353]: Connection closed by 91.244.168.61 port 49290
+Nov 29 01:05:01 honeypot CRON[82354]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 01:05:01 honeypot CRON[82354]: pam_unix(cron:session): session closed for user root
+Nov 29 01:14:22 honeypot sshd[82360]: Received disconnect from 101.126.69.201 port 47444:11: Bye Bye [preauth]
+Nov 29 01:14:22 honeypot sshd[82360]: Disconnected from authenticating user root 101.126.69.201 port 47444 [preauth]
+Nov 29 01:15:01 honeypot CRON[82362]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 01:15:01 honeypot CRON[82362]: pam_unix(cron:session): session closed for user root
+Nov 29 01:17:01 honeypot CRON[82365]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 01:17:01 honeypot CRON[82365]: pam_unix(cron:session): session closed for user root
+Nov 29 01:25:01 honeypot CRON[82374]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 01:25:01 honeypot CRON[82374]: pam_unix(cron:session): session closed for user root
+Nov 29 01:35:01 honeypot CRON[82380]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 01:35:01 honeypot CRON[82380]: pam_unix(cron:session): session closed for user root
+Nov 29 01:38:20 honeypot sshd[82383]: Connection reset by 205.210.31.106 port 62242 [preauth]
+Nov 29 01:45:01 honeypot CRON[82402]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 01:45:01 honeypot CRON[82402]: pam_unix(cron:session): session closed for user root
+Nov 29 01:55:01 honeypot CRON[82416]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 01:55:01 honeypot CRON[82416]: pam_unix(cron:session): session closed for user root
+Nov 29 01:56:02 honeypot sshd[82419]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 01:56:02 honeypot sshd[82419]: Connection closed by 200.8.9.91 port 1778
+Nov 29 01:58:23 honeypot sshd[82420]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 01:58:23 honeypot sshd[82420]: Connection closed by 200.8.9.91 port 64063
+Nov 29 02:05:01 honeypot CRON[82424]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 02:05:01 honeypot CRON[82424]: pam_unix(cron:session): session closed for user root
+Nov 29 02:07:48 honeypot sshd[82427]: Received disconnect from 106.12.38.73 port 42608:11:  [preauth]
+Nov 29 02:07:48 honeypot sshd[82427]: Disconnected from authenticating user root 106.12.38.73 port 42608 [preauth]
+Nov 29 02:07:56 honeypot sshd[82429]: Connection closed by 8.222.178.31 port 43862 [preauth]
+Nov 29 02:15:01 honeypot CRON[82433]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 02:15:01 honeypot CRON[82433]: pam_unix(cron:session): session closed for user root
+Nov 29 02:17:01 honeypot CRON[82436]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 02:17:01 honeypot CRON[82436]: pam_unix(cron:session): session closed for user root
+Nov 29 02:19:50 honeypot sshd[82439]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 02:19:50 honeypot sshd[82439]: Connection closed by 45.198.224.117 port 48142
+Nov 29 02:25:01 honeypot CRON[82442]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 02:25:01 honeypot CRON[82442]: pam_unix(cron:session): session closed for user root
+Nov 29 02:34:37 honeypot sshd[82466]: error: kex_exchange_identification: read: Connection reset by peer
+Nov 29 02:34:37 honeypot sshd[82466]: Connection reset by 45.79.115.134 port 52121
+Nov 29 02:35:01 honeypot CRON[82467]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 02:35:01 honeypot CRON[82467]: pam_unix(cron:session): session closed for user root
+Nov 29 02:45:01 honeypot CRON[82474]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 02:45:01 honeypot CRON[82474]: pam_unix(cron:session): session closed for user root
+Nov 29 02:50:38 honeypot sshd[82484]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 02:50:38 honeypot sshd[82484]: Connection closed by 87.236.176.48 port 38631
+Nov 29 02:50:39 honeypot sshd[82485]: Connection closed by 87.236.176.48 port 57843 [preauth]
+Nov 29 02:55:01 honeypot CRON[82501]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 02:55:01 honeypot CRON[82501]: pam_unix(cron:session): session closed for user root
+Nov 29 02:57:06 honeypot sshd[82509]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 02:57:06 honeypot sshd[82509]: Connection closed by 180.72.17.12 port 44364
+Nov 29 02:57:29 honeypot sshd[82510]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 02:57:29 honeypot sshd[82510]: Connection closed by 180.72.17.12 port 60928
+Nov 29 02:58:26 honeypot sshd[82511]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 02:58:26 honeypot sshd[82511]: Connection closed by 84.54.71.5 port 34958
+Nov 29 02:58:40 honeypot sshd[82512]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 02:58:40 honeypot sshd[82512]: Connection closed by 84.54.71.5 port 45705
+Nov 29 03:01:49 honeypot sshd[82516]: Connection reset by 161.35.51.104 port 20630 [preauth]
+Nov 29 03:05:01 honeypot CRON[82518]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 03:05:01 honeypot CRON[82518]: pam_unix(cron:session): session closed for user root
+Nov 29 03:10:01 honeypot CRON[82522]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 03:10:01 honeypot CRON[82522]: pam_unix(cron:session): session closed for user root
+Nov 29 03:11:06 honeypot sshd[82524]: Connection reset by 205.210.31.131 port 59964 [preauth]
+Nov 29 03:15:01 honeypot CRON[82530]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 03:15:01 honeypot CRON[82530]: pam_unix(cron:session): session closed for user root
+Nov 29 03:17:01 honeypot CRON[82534]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 03:17:01 honeypot CRON[82534]: pam_unix(cron:session): session closed for user root
+Nov 29 03:18:01 honeypot sshd[82539]: Received disconnect from 43.140.242.229 port 46587:11: Bye Bye [preauth]
+Nov 29 03:18:01 honeypot sshd[82539]: Disconnected from authenticating user root 43.140.242.229 port 46587 [preauth]
+Nov 29 03:21:32 honeypot sshd[82543]: Invalid user ubuntu from 106.12.38.73 port 38110
+Nov 29 03:21:32 honeypot sshd[82543]: Received disconnect from 106.12.38.73 port 38110:11:  [preauth]
+Nov 29 03:21:32 honeypot sshd[82543]: Disconnected from invalid user ubuntu 106.12.38.73 port 38110 [preauth]
+Nov 29 03:25:01 honeypot CRON[82545]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 03:25:01 honeypot CRON[82545]: pam_unix(cron:session): session closed for user root
+Nov 29 03:29:24 honeypot sshd[82563]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 03:29:24 honeypot sshd[82563]: Connection closed by 50.77.35.74 port 53339
+Nov 29 03:30:01 honeypot CRON[82564]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 03:30:01 honeypot CRON[82564]: pam_unix(cron:session): session closed for user root
+Nov 29 03:30:08 honeypot sshd[82566]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 03:30:08 honeypot sshd[82566]: Connection closed by 50.77.35.74 port 45353
+Nov 29 03:35:01 honeypot CRON[82571]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 03:35:01 honeypot CRON[82571]: pam_unix(cron:session): session closed for user root
+Nov 29 03:45:01 honeypot CRON[82577]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 03:45:01 honeypot CRON[82577]: pam_unix(cron:session): session closed for user root
+Nov 29 03:55:01 honeypot CRON[83032]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 03:55:01 honeypot CRON[83032]: pam_unix(cron:session): session closed for user root
+Nov 29 04:00:42 honeypot sshd[83037]: error: kex_exchange_identification: client sent invalid protocol identifier ""
+Nov 29 04:00:42 honeypot sshd[83037]: banner exchange: Connection from 18.218.118.203 port 53884: invalid format
+Nov 29 04:01:25 honeypot sshd[83040]: Connection closed by 18.218.118.203 port 50872 [preauth]
+Nov 29 04:05:01 honeypot CRON[83042]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 04:05:01 honeypot CRON[83042]: pam_unix(cron:session): session closed for user root
+Nov 29 04:10:28 honeypot sshd[83046]: Received disconnect from 14.103.108.102 port 38454:11: Bye Bye [preauth]
+Nov 29 04:10:28 honeypot sshd[83046]: Disconnected from authenticating user root 14.103.108.102 port 38454 [preauth]
+Nov 29 04:15:01 honeypot CRON[83049]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 04:15:02 honeypot CRON[83049]: pam_unix(cron:session): session closed for user root
+Nov 29 04:17:02 honeypot CRON[83054]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 04:17:02 honeypot CRON[83054]: pam_unix(cron:session): session closed for user root
+Nov 29 04:25:01 honeypot CRON[83060]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 04:25:01 honeypot CRON[83060]: pam_unix(cron:session): session closed for user root
+Nov 29 04:35:01 honeypot CRON[83069]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 04:35:01 honeypot CRON[83069]: pam_unix(cron:session): session closed for user root
+Nov 29 04:36:05 honeypot sshd[83072]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 04:36:05 honeypot sshd[83072]: Connection closed by 212.32.192.138 port 16492
+Nov 29 04:36:31 honeypot sshd[83073]: error: kex_exchange_identification: read: Connection reset by peer
+Nov 29 04:36:31 honeypot sshd[83073]: Connection reset by 212.32.192.138 port 19385
+Nov 29 04:36:35 honeypot sshd[83074]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 04:36:35 honeypot sshd[83074]: Connection closed by 77.90.185.14 port 65105
+Nov 29 04:45:01 honeypot CRON[83078]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 04:45:01 honeypot CRON[83078]: pam_unix(cron:session): session closed for user root
+Nov 29 04:55:01 honeypot CRON[83102]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 04:55:01 honeypot CRON[83102]: pam_unix(cron:session): session closed for user root
+Nov 29 05:05:01 honeypot CRON[83112]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 05:05:01 honeypot CRON[83112]: pam_unix(cron:session): session closed for user root
+Nov 29 05:15:01 honeypot CRON[83118]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 05:15:01 honeypot CRON[83118]: pam_unix(cron:session): session closed for user root
+Nov 29 05:17:01 honeypot CRON[83122]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 05:17:01 honeypot CRON[83122]: pam_unix(cron:session): session closed for user root
+Nov 29 05:25:01 honeypot CRON[83128]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 05:25:01 honeypot CRON[83128]: pam_unix(cron:session): session closed for user root
+Nov 29 05:35:01 honeypot CRON[83184]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 05:35:01 honeypot CRON[83184]: pam_unix(cron:session): session closed for user root
+Nov 29 05:45:01 honeypot CRON[83190]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 05:45:01 honeypot CRON[83190]: pam_unix(cron:session): session closed for user root
+Nov 29 05:55:01 honeypot CRON[83213]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 05:55:01 honeypot CRON[83213]: pam_unix(cron:session): session closed for user root
+Nov 29 06:05:01 honeypot CRON[83222]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 06:05:01 honeypot CRON[83222]: pam_unix(cron:session): session closed for user root
+Nov 29 06:15:01 honeypot CRON[83239]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 06:15:01 honeypot CRON[83239]: pam_unix(cron:session): session closed for user root
+Nov 29 06:16:14 honeypot sshd[83243]: Connection reset by 205.210.31.56 port 60296 [preauth]
+Nov 29 06:17:01 honeypot CRON[83245]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 06:17:01 honeypot CRON[83245]: pam_unix(cron:session): session closed for user root
+Nov 29 06:25:01 honeypot CRON[83258]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 06:25:01 honeypot CRON[83257]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 06:25:01 honeypot CRON[83258]: pam_unix(cron:session): session closed for user root
+Nov 29 06:25:01 honeypot CRON[83257]: pam_unix(cron:session): session closed for user root
+Nov 29 06:35:01 honeypot CRON[83347]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 06:35:01 honeypot CRON[83347]: pam_unix(cron:session): session closed for user root
+Nov 29 06:38:14 honeypot sshd[83351]: Connection closed by 212.73.148.33 port 37268 [preauth]
+Nov 29 06:45:01 honeypot CRON[83403]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 06:45:01 honeypot CRON[83403]: pam_unix(cron:session): session closed for user root
+Nov 29 06:47:01 honeypot CRON[83407]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 06:47:01 honeypot CRON[83407]: pam_unix(cron:session): session closed for user root
+Nov 29 06:55:01 honeypot CRON[83419]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 06:55:01 honeypot CRON[83419]: pam_unix(cron:session): session closed for user root
+Nov 29 06:58:39 honeypot sshd[83435]: Invalid user cristian from 106.12.38.73 port 52760
+Nov 29 06:58:39 honeypot sshd[83435]: Received disconnect from 106.12.38.73 port 52760:11:  [preauth]
+Nov 29 06:58:39 honeypot sshd[83435]: Disconnected from invalid user cristian 106.12.38.73 port 52760 [preauth]
+Nov 29 07:05:01 honeypot CRON[83455]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 07:05:01 honeypot CRON[83455]: pam_unix(cron:session): session closed for user root
+Nov 29 07:15:01 honeypot CRON[83465]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 07:15:01 honeypot CRON[83465]: pam_unix(cron:session): session closed for user root
+Nov 29 07:17:01 honeypot CRON[83468]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 07:17:01 honeypot CRON[83468]: pam_unix(cron:session): session closed for user root
+Nov 29 07:25:01 honeypot CRON[83474]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 07:25:01 honeypot CRON[83474]: pam_unix(cron:session): session closed for user root
+Nov 29 07:31:01 honeypot sshd[83500]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 07:31:01 honeypot sshd[83500]: Connection closed by 189.189.230.123 port 60596
+Nov 29 07:31:23 honeypot sshd[83502]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 07:31:23 honeypot sshd[83502]: Connection closed by 189.189.230.123 port 42446
+Nov 29 07:35:01 honeypot CRON[83504]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 07:35:01 honeypot CRON[83504]: pam_unix(cron:session): session closed for user root
+Nov 29 07:45:01 honeypot CRON[83510]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 07:45:01 honeypot CRON[83510]: pam_unix(cron:session): session closed for user root
+Nov 29 07:55:01 honeypot CRON[83521]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 07:55:01 honeypot CRON[83521]: pam_unix(cron:session): session closed for user root
+Nov 29 08:05:01 honeypot CRON[83528]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 08:05:01 honeypot CRON[83528]: pam_unix(cron:session): session closed for user root
+Nov 29 08:15:01 honeypot CRON[83545]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 08:15:01 honeypot CRON[83545]: pam_unix(cron:session): session closed for user root
+Nov 29 08:17:01 honeypot CRON[83548]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 08:17:01 honeypot CRON[83548]: pam_unix(cron:session): session closed for user root
+Nov 29 08:25:01 honeypot CRON[83568]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 08:25:01 honeypot CRON[83568]: pam_unix(cron:session): session closed for user root
+Nov 29 08:35:01 honeypot CRON[83581]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 08:35:01 honeypot CRON[83581]: pam_unix(cron:session): session closed for user root
+Nov 29 08:37:35 honeypot sshd[83585]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 08:37:35 honeypot sshd[83585]: Connection closed by 95.32.205.175 port 4119
+Nov 29 08:45:01 honeypot CRON[83589]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 08:45:01 honeypot CRON[83589]: pam_unix(cron:session): session closed for user root
+Nov 29 08:48:54 honeypot sshd[83597]: Connection closed by 66.132.186.169 port 47564 [preauth]
+Nov 29 08:55:01 honeypot CRON[83602]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 08:55:01 honeypot CRON[83602]: pam_unix(cron:session): session closed for user root
+Nov 29 08:58:58 honeypot sshd[83605]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 08:58:58 honeypot sshd[83605]: Connection closed by 165.154.62.141 port 45486
+Nov 29 08:58:58 honeypot sshd[83606]: Connection closed by 165.154.62.141 port 45644 [preauth]
+Nov 29 08:59:00 honeypot sshd[83608]: Unable to negotiate with 165.154.62.141 port 45932: no matching host key type found. Their offer: ssh-rsa [preauth]
+Nov 29 09:05:01 honeypot CRON[83614]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 09:05:01 honeypot CRON[83614]: pam_unix(cron:session): session closed for user root
+Nov 29 09:10:59 honeypot sshd[83618]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 09:10:59 honeypot sshd[83618]: Connection closed by 77.90.185.14 port 65105
+Nov 29 09:15:01 honeypot CRON[83621]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 09:15:01 honeypot CRON[83621]: pam_unix(cron:session): session closed for user root
+Nov 29 09:17:01 honeypot CRON[83626]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 09:17:01 honeypot CRON[83626]: pam_unix(cron:session): session closed for user root
+Nov 29 09:25:01 honeypot CRON[83632]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 09:25:01 honeypot CRON[83632]: pam_unix(cron:session): session closed for user root
+Nov 29 09:35:01 honeypot CRON[83638]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 09:35:01 honeypot CRON[83638]: pam_unix(cron:session): session closed for user root
+Nov 29 09:35:11 honeypot sshd[83641]: error: kex_exchange_identification: banner line contains invalid characters
+Nov 29 09:35:11 honeypot sshd[83641]: banner exchange: Connection from 178.62.254.15 port 50056: invalid format
+Nov 29 09:45:01 honeypot CRON[83656]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 09:45:01 honeypot CRON[83656]: pam_unix(cron:session): session closed for user root
+Nov 29 09:51:37 honeypot sshd[83683]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 09:51:37 honeypot sshd[83683]: Connection closed by 187.189.242.209 port 32882
+Nov 29 09:55:01 honeypot CRON[83684]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 09:55:01 honeypot CRON[83684]: pam_unix(cron:session): session closed for user root
+Nov 29 10:05:01 honeypot CRON[83691]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 10:05:01 honeypot CRON[83691]: pam_unix(cron:session): session closed for user root
+Nov 29 10:08:41 honeypot sshd[83695]: Invalid user  from 64.62.197.148 port 42371
+Nov 29 10:08:44 honeypot sshd[83695]: Connection closed by invalid user  64.62.197.148 port 42371 [preauth]
+Nov 29 10:15:01 honeypot CRON[83700]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 10:15:01 honeypot CRON[83700]: pam_unix(cron:session): session closed for user root
+Nov 29 10:17:01 honeypot CRON[83703]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 10:17:01 honeypot CRON[83703]: pam_unix(cron:session): session closed for user root
+Nov 29 10:22:27 honeypot sshd[83709]: Received disconnect from 14.103.117.88 port 44928:11: Bye Bye [preauth]
+Nov 29 10:22:27 honeypot sshd[83709]: Disconnected from authenticating user root 14.103.117.88 port 44928 [preauth]
+Nov 29 10:25:01 honeypot CRON[83711]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 10:25:01 honeypot CRON[83711]: pam_unix(cron:session): session closed for user root
+Nov 29 10:35:01 honeypot CRON[83736]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 10:35:01 honeypot CRON[83736]: pam_unix(cron:session): session closed for user root
+Nov 29 10:45:01 honeypot CRON[83742]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 10:45:01 honeypot CRON[83742]: pam_unix(cron:session): session closed for user root
+Nov 29 10:55:01 honeypot CRON[83753]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 10:55:01 honeypot CRON[83753]: pam_unix(cron:session): session closed for user root
+Nov 29 11:02:28 honeypot sshd[83759]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 11:02:28 honeypot sshd[83759]: Connection closed by 121.40.47.123 port 44308
+Nov 29 11:02:42 honeypot sshd[83760]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 11:02:42 honeypot sshd[83760]: Connection closed by 121.40.47.123 port 44702
+Nov 29 11:05:01 honeypot CRON[83761]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 11:05:01 honeypot CRON[83761]: pam_unix(cron:session): session closed for user root
+Nov 29 11:10:39 honeypot sshd[83765]: error: kex_exchange_identification: banner line contains invalid characters
+Nov 29 11:10:39 honeypot sshd[83765]: banner exchange: Connection from 58.42.204.29 port 34872: invalid format
+Nov 29 11:10:44 honeypot sshd[83766]: Received disconnect from 58.42.204.29 port 59978:11: Bye Bye [preauth]
+Nov 29 11:10:44 honeypot sshd[83766]: Disconnected from 58.42.204.29 port 59978 [preauth]
+Nov 29 11:12:22 honeypot sshd[83770]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 11:12:22 honeypot sshd[83770]: Connection closed by 5.227.28.56 port 44744
+Nov 29 11:15:01 honeypot CRON[83771]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 11:15:01 honeypot CRON[83771]: pam_unix(cron:session): session closed for user root
+Nov 29 11:17:01 honeypot CRON[83775]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 11:17:01 honeypot CRON[83775]: pam_unix(cron:session): session closed for user root
+Nov 29 11:17:12 honeypot sshd[83778]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 11:17:12 honeypot sshd[83778]: Connection closed by 177.238.240.109 port 52386
+Nov 29 11:17:59 honeypot sshd[83779]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 11:17:59 honeypot sshd[83779]: Connection closed by 177.238.240.109 port 58223
+Nov 29 11:25:01 honeypot CRON[83783]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 11:25:01 honeypot CRON[83783]: pam_unix(cron:session): session closed for user root
+Nov 29 11:25:12 honeypot sshd[83786]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 11:25:12 honeypot sshd[83786]: Connection closed by 103.39.219.58 port 51674
+Nov 29 11:35:01 honeypot CRON[83791]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 11:35:01 honeypot CRON[83791]: pam_unix(cron:session): session closed for user root
+Nov 29 11:35:58 honeypot sshd[83794]: error: kex_exchange_identification: read: Connection reset by peer
+Nov 29 11:35:58 honeypot sshd[83794]: Connection reset by 31.14.254.125 port 43699
+Nov 29 11:37:24 honeypot sshd[83795]: Received disconnect from 14.103.71.220 port 36082:11: Bye Bye [preauth]
+Nov 29 11:37:24 honeypot sshd[83795]: Disconnected from authenticating user root 14.103.71.220 port 36082 [preauth]
+Nov 29 11:37:24 honeypot sshd[83797]: Received disconnect from 14.103.71.220 port 36084:11: Bye Bye [preauth]
+Nov 29 11:37:24 honeypot sshd[83797]: Disconnected from authenticating user root 14.103.71.220 port 36084 [preauth]
+Nov 29 11:38:12 honeypot sshd[83799]: Connection reset by 77.67.26.244 port 6806 [preauth]
+Nov 29 11:38:50 honeypot sshd[83801]: error: kex_exchange_identification: client sent invalid protocol identifier "GET / HTTP/1.1"
+Nov 29 11:38:50 honeypot sshd[83801]: banner exchange: Connection from 143.198.115.133 port 47298: invalid format
+Nov 29 11:38:51 honeypot sshd[83802]: error: kex_exchange_identification: client sent invalid protocol identifier "GET /favicon.ico HTTP/1.1"
+Nov 29 11:38:51 honeypot sshd[83802]: banner exchange: Connection from 143.198.115.133 port 47304: invalid format
+Nov 29 11:45:01 honeypot CRON[83806]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 11:45:01 honeypot CRON[83806]: pam_unix(cron:session): session closed for user root
+Nov 29 11:48:11 honeypot sshd[83815]: Received disconnect from 14.103.86.48 port 35962:11: Bye Bye [preauth]
+Nov 29 11:48:11 honeypot sshd[83815]: Disconnected from authenticating user root 14.103.86.48 port 35962 [preauth]
+Nov 29 11:55:01 honeypot CRON[83820]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 11:55:01 honeypot CRON[83820]: pam_unix(cron:session): session closed for user root
+Nov 29 12:05:01 honeypot CRON[83840]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 12:05:01 honeypot CRON[83840]: pam_unix(cron:session): session closed for user root
+Nov 29 12:15:01 honeypot CRON[83846]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 12:15:01 honeypot CRON[83846]: pam_unix(cron:session): session closed for user root
+Nov 29 12:17:01 honeypot CRON[83849]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 12:17:01 honeypot CRON[83849]: pam_unix(cron:session): session closed for user root
+Nov 29 12:21:56 honeypot sshd[83854]: error: kex_exchange_identification: client sent invalid protocol identifier "GET / HTTP/1.1"
+Nov 29 12:21:56 honeypot sshd[83854]: banner exchange: Connection from 184.105.247.254 port 19730: invalid format
+Nov 29 12:22:16 honeypot sshd[83855]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 12:22:16 honeypot sshd[83855]: Connection closed by 102.152.197.3 port 58202
+Nov 29 12:23:00 honeypot sshd[83856]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 12:23:00 honeypot sshd[83856]: Connection closed by 102.152.197.3 port 53950
+Nov 29 12:25:01 honeypot CRON[83857]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 12:25:01 honeypot CRON[83857]: pam_unix(cron:session): session closed for user root
+Nov 29 12:27:40 honeypot sshd[83880]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 12:27:40 honeypot sshd[83880]: Connection closed by 198.235.24.130 port 52141
+Nov 29 12:27:44 honeypot sshd[83878]: Connection reset by 147.185.132.79 port 58900 [preauth]
+Nov 29 12:35:01 honeypot CRON[83900]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 12:35:01 honeypot CRON[83900]: pam_unix(cron:session): session closed for user root
+Nov 29 12:45:01 honeypot CRON[83906]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 12:45:01 honeypot CRON[83906]: pam_unix(cron:session): session closed for user root
+Nov 29 12:55:01 honeypot CRON[83918]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 12:55:01 honeypot CRON[83918]: pam_unix(cron:session): session closed for user root
+Nov 29 13:05:01 honeypot CRON[83924]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 13:05:01 honeypot CRON[83924]: pam_unix(cron:session): session closed for user root
+Nov 29 13:15:01 honeypot CRON[83944]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 13:15:01 honeypot CRON[83944]: pam_unix(cron:session): session closed for user root
+Nov 29 13:17:01 honeypot CRON[83947]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 13:17:01 honeypot CRON[83947]: pam_unix(cron:session): session closed for user root
+Nov 29 13:25:01 honeypot CRON[83956]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 13:25:01 honeypot CRON[83956]: pam_unix(cron:session): session closed for user root
+Nov 29 13:35:01 honeypot CRON[83964]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 13:35:01 honeypot CRON[83964]: pam_unix(cron:session): session closed for user root
+Nov 29 13:45:01 honeypot CRON[83971]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 13:45:01 honeypot CRON[83971]: pam_unix(cron:session): session closed for user root
+Nov 29 13:55:01 honeypot CRON[83981]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 13:55:01 honeypot CRON[83981]: pam_unix(cron:session): session closed for user root
+Nov 29 14:05:01 honeypot CRON[83988]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 14:05:01 honeypot CRON[83988]: pam_unix(cron:session): session closed for user root
+Nov 29 14:14:38 honeypot sshd[84009]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 14:14:38 honeypot sshd[84009]: Connection closed by 190.173.24.60 port 45264
+Nov 29 14:15:01 honeypot CRON[84010]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 14:15:01 honeypot CRON[84010]: pam_unix(cron:session): session closed for user root
+Nov 29 14:17:01 honeypot CRON[84013]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 14:17:01 honeypot CRON[84013]: pam_unix(cron:session): session closed for user root
+Nov 29 14:23:29 honeypot sshd[84018]: Received disconnect from 118.196.119.108 port 53654:11: Bye Bye [preauth]
+Nov 29 14:23:29 honeypot sshd[84018]: Disconnected from authenticating user root 118.196.119.108 port 53654 [preauth]
+Nov 29 14:25:01 honeypot CRON[84020]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 14:25:01 honeypot CRON[84020]: pam_unix(cron:session): session closed for user root
+Nov 29 14:35:01 honeypot CRON[84026]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 14:35:01 honeypot CRON[84026]: pam_unix(cron:session): session closed for user root
+Nov 29 14:35:46 honeypot sshd[84029]: Received disconnect from 101.126.24.71 port 56334:11: Bye Bye [preauth]
+Nov 29 14:35:46 honeypot sshd[84029]: Disconnected from authenticating user root 101.126.24.71 port 56334 [preauth]
+Nov 29 14:45:01 honeypot CRON[84034]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 14:45:01 honeypot CRON[84034]: pam_unix(cron:session): session closed for user root
+Nov 29 14:55:01 honeypot CRON[84045]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 14:55:01 honeypot CRON[84045]: pam_unix(cron:session): session closed for user root
+Nov 29 15:05:01 honeypot CRON[84052]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 15:05:01 honeypot CRON[84052]: pam_unix(cron:session): session closed for user root
+Nov 29 15:07:19 honeypot sshd[84055]: Invalid user admin from 2.57.121.25 port 7212
+Nov 29 15:07:19 honeypot sshd[84055]: Connection closed by invalid user admin 2.57.121.25 port 7212 [preauth]
+Nov 29 15:15:01 honeypot CRON[84073]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 15:15:01 honeypot CRON[84073]: pam_unix(cron:session): session closed for user root
+Nov 29 15:17:01 honeypot CRON[84076]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 15:17:01 honeypot CRON[84076]: pam_unix(cron:session): session closed for user root
+Nov 29 15:25:01 honeypot CRON[84085]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 15:25:01 honeypot CRON[84085]: pam_unix(cron:session): session closed for user root
+Nov 29 15:35:01 honeypot CRON[84091]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 15:35:01 honeypot CRON[84091]: pam_unix(cron:session): session closed for user root
+Nov 29 15:45:01 honeypot CRON[84098]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 15:45:01 honeypot CRON[84098]: pam_unix(cron:session): session closed for user root
+Nov 29 15:54:46 honeypot sshd[84185]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 15:54:46 honeypot sshd[84185]: Connection closed by 148.227.74.126 port 4631
+Nov 29 15:55:01 honeypot CRON[84186]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 15:55:01 honeypot CRON[84186]: pam_unix(cron:session): session closed for user root
+Nov 29 15:55:28 honeypot sshd[84189]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 15:55:28 honeypot sshd[84189]: Connection closed by 148.227.74.126 port 15061
+Nov 29 16:05:01 honeypot CRON[84193]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 16:05:01 honeypot CRON[84193]: pam_unix(cron:session): session closed for user root
+Nov 29 16:15:01 honeypot CRON[84200]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 16:15:01 honeypot CRON[84200]: pam_unix(cron:session): session closed for user root
+Nov 29 16:17:01 honeypot CRON[84203]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 16:17:01 honeypot CRON[84203]: pam_unix(cron:session): session closed for user root
+Nov 29 16:25:01 honeypot CRON[84209]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 16:25:01 honeypot CRON[84209]: pam_unix(cron:session): session closed for user root
+Nov 29 16:31:28 honeypot sshd[84222]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 16:31:28 honeypot sshd[84222]: Connection closed by 176.208.33.183 port 19474
+Nov 29 16:35:01 honeypot CRON[84224]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 16:35:01 honeypot CRON[84224]: pam_unix(cron:session): session closed for user root
+Nov 29 16:45:01 honeypot CRON[84246]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 16:45:01 honeypot CRON[84246]: pam_unix(cron:session): session closed for user root
+Nov 29 16:48:18 honeypot sshd[84255]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 16:48:18 honeypot sshd[84255]: Connection closed by 176.208.33.183 port 28071
+Nov 29 16:55:01 honeypot CRON[84259]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 16:55:01 honeypot CRON[84259]: pam_unix(cron:session): session closed for user root
+Nov 29 17:05:01 honeypot CRON[84265]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 17:05:01 honeypot CRON[84265]: pam_unix(cron:session): session closed for user root
+Nov 29 17:08:44 honeypot sshd[84269]: Connection closed by 149.165.154.209 port 37291 [preauth]
+Nov 29 17:15:01 honeypot CRON[84274]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 17:15:01 honeypot CRON[84274]: pam_unix(cron:session): session closed for user root
+Nov 29 17:17:01 honeypot CRON[84277]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 17:17:01 honeypot CRON[84277]: pam_unix(cron:session): session closed for user root
+Nov 29 17:17:29 honeypot sshd[84280]: error: kex_exchange_identification: client sent invalid protocol identifier "GET / HTTP/1.1"
+Nov 29 17:17:29 honeypot sshd[84280]: banner exchange: Connection from 45.33.80.243 port 60860: invalid format
+Nov 29 17:17:30 honeypot sshd[84281]: error: kex_exchange_identification: banner line contains invalid characters
+Nov 29 17:17:30 honeypot sshd[84281]: banner exchange: Connection from 45.33.80.243 port 60866: invalid format
+Nov 29 17:25:01 honeypot CRON[84285]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 17:25:01 honeypot CRON[84285]: pam_unix(cron:session): session closed for user root
+Nov 29 17:26:52 honeypot sshd[84306]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 17:26:52 honeypot sshd[84306]: Connection closed by 91.245.104.109 port 39646
+Nov 29 17:27:02 honeypot sshd[84307]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 17:27:02 honeypot sshd[84307]: Connection closed by 91.245.104.109 port 39378
+Nov 29 17:35:01 honeypot CRON[84310]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 17:35:01 honeypot CRON[84310]: pam_unix(cron:session): session closed for user root
+Nov 29 17:45:01 honeypot CRON[84322]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 17:45:01 honeypot CRON[84322]: pam_unix(cron:session): session closed for user root
+Nov 29 17:55:01 honeypot CRON[84354]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 17:55:01 honeypot CRON[84354]: pam_unix(cron:session): session closed for user root
+Nov 29 18:05:01 honeypot CRON[84363]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 18:05:01 honeypot CRON[84363]: pam_unix(cron:session): session closed for user root
+Nov 29 18:09:00 honeypot sshd[84367]: Invalid user pkiuser from 115.191.3.249 port 56498
+Nov 29 18:09:00 honeypot sshd[84367]: Received disconnect from 115.191.3.249 port 56498:11: Bye Bye [preauth]
+Nov 29 18:09:00 honeypot sshd[84367]: Disconnected from invalid user pkiuser 115.191.3.249 port 56498 [preauth]
+Nov 29 18:15:01 honeypot CRON[84371]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 18:15:01 honeypot CRON[84371]: pam_unix(cron:session): session closed for user root
+Nov 29 18:17:01 honeypot CRON[84375]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 18:17:01 honeypot CRON[84375]: pam_unix(cron:session): session closed for user root
+Nov 29 18:25:01 honeypot CRON[84381]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 18:25:01 honeypot CRON[84381]: pam_unix(cron:session): session closed for user root
+Nov 29 18:28:32 honeypot sshd[84397]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 18:28:32 honeypot sshd[84397]: Connection closed by 216.25.90.65 port 56645
+Nov 29 18:35:01 honeypot CRON[84403]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 18:35:01 honeypot CRON[84403]: pam_unix(cron:session): session closed for user root
+Nov 29 18:38:29 honeypot sshd[84408]: Connection reset by 147.185.133.183 port 59590 [preauth]
+Nov 29 18:45:01 honeypot CRON[84417]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 18:45:01 honeypot CRON[84417]: pam_unix(cron:session): session closed for user root
+Nov 29 18:47:12 honeypot sshd[84421]: Connection closed by authenticating user root 101.36.228.201 port 60016 [preauth]
+Nov 29 18:47:40 honeypot sshd[84423]: Invalid user ubuntu from 101.36.228.201 port 55764
+Nov 29 18:47:40 honeypot sshd[84423]: Connection closed by invalid user ubuntu 101.36.228.201 port 55764 [preauth]
+Nov 29 18:47:42 honeypot sshd[84425]: Invalid user ubuntu from 101.36.228.201 port 57024
+Nov 29 18:47:42 honeypot sshd[84425]: Connection closed by invalid user ubuntu 101.36.228.201 port 57024 [preauth]
+Nov 29 18:48:06 honeypot sshd[84427]: Invalid user admin from 101.36.228.201 port 49598
+Nov 29 18:48:06 honeypot sshd[84427]: Connection closed by invalid user admin 101.36.228.201 port 49598 [preauth]
+Nov 29 18:55:01 honeypot CRON[84432]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 18:55:01 honeypot CRON[84432]: pam_unix(cron:session): session closed for user root
+Nov 29 19:01:31 honeypot systemd-logind[787]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+Nov 29 19:01:31 honeypot systemd-logind[787]: Watching system buttons on /dev/input/event0 (Power Button)
+Nov 29 19:01:31 honeypot systemd-logind[787]: Watching system buttons on /dev/input/event1 (Sleep Button)
+Nov 29 19:02:36 honeypot sshd[84844]: Invalid user  from 43.128.101.247 port 33972
+Nov 29 19:02:37 honeypot sshd[84844]: Connection closed by invalid user  43.128.101.247 port 33972 [preauth]
+Nov 29 19:05:01 honeypot CRON[84846]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 19:05:01 honeypot CRON[84846]: pam_unix(cron:session): session closed for user root
+Nov 29 19:15:01 honeypot CRON[84867]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 19:15:01 honeypot CRON[84867]: pam_unix(cron:session): session closed for user root
+Nov 29 19:17:01 honeypot CRON[84870]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 19:17:01 honeypot CRON[84870]: pam_unix(cron:session): session closed for user root
+Nov 29 19:25:01 honeypot CRON[84879]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 19:25:01 honeypot CRON[84879]: pam_unix(cron:session): session closed for user root
+Nov 29 19:35:01 honeypot CRON[84888]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 19:35:01 honeypot CRON[84888]: pam_unix(cron:session): session closed for user root
+Nov 29 19:44:07 honeypot sshd[84895]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 19:44:07 honeypot sshd[84895]: Connection closed by 181.114.160.249 port 38644
+Nov 29 19:45:01 honeypot CRON[84901]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 19:45:01 honeypot CRON[84901]: pam_unix(cron:session): session closed for user root
+Nov 29 19:55:01 honeypot CRON[84907]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 19:55:01 honeypot CRON[84907]: pam_unix(cron:session): session closed for user root
+Nov 29 20:03:54 honeypot sshd[84914]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 20:03:54 honeypot sshd[84914]: Connection closed by 176.103.27.236 port 55844
+Nov 29 20:04:10 honeypot sshd[84915]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 20:04:10 honeypot sshd[84915]: Connection closed by 176.103.27.236 port 47276
+Nov 29 20:05:01 honeypot CRON[84916]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 20:05:01 honeypot CRON[84916]: pam_unix(cron:session): session closed for user root
+Nov 29 20:15:01 honeypot CRON[84937]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 20:15:01 honeypot CRON[84937]: pam_unix(cron:session): session closed for user root
+Nov 29 20:15:10 honeypot sshd[84941]: error: kex_exchange_identification: Connection closed by remote host
+Nov 29 20:15:10 honeypot sshd[84941]: Connection closed by 95.158.48.142 port 63473
+Nov 29 20:17:01 honeypot CRON[84943]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 20:17:01 honeypot CRON[84943]: pam_unix(cron:session): session closed for user root
+Nov 29 20:25:01 honeypot CRON[84949]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 20:25:01 honeypot CRON[84949]: pam_unix(cron:session): session closed for user root
+Nov 29 20:35:01 honeypot CRON[84955]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 20:35:01 honeypot CRON[84955]: pam_unix(cron:session): session closed for user root
+Nov 29 20:38:37 honeypot sshd[84958]: Received disconnect from 118.89.116.137 port 60690:11: Bye Bye [preauth]
+Nov 29 20:38:37 honeypot sshd[84958]: Disconnected from authenticating user root 118.89.116.137 port 60690 [preauth]
+Nov 29 20:45:01 honeypot CRON[84968]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 20:45:01 honeypot CRON[84968]: pam_unix(cron:session): session closed for user root
+Nov 29 20:45:48 honeypot sshd[84971]: Connection closed by 184.192.226.13 port 18258 [preauth]
+Nov 29 20:55:01 honeypot CRON[84977]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 20:55:01 honeypot CRON[84977]: pam_unix(cron:session): session closed for user root
+Nov 29 20:55:08 honeypot sshd[84980]: Accepted publickey for root from 198.51.100.7 port 13540 ssh2: ED25519 SHA256:lLOGSBmkAlDhQipLOVkA0DFNr7ahQxyS9q0DsWy5qng
+Nov 29 20:55:08 honeypot sshd[84980]: pam_unix(sshd:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 20:55:08 honeypot systemd-logind[787]: New session 3419 of user root.
+Nov 29 20:55:08 honeypot systemd: pam_unix(systemd-user:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 20:55:09 honeypot sshd[84980]: Received disconnect from 198.51.100.7 port 13540:11: disconnected by user
+Nov 29 20:55:09 honeypot sshd[84980]: Disconnected from user root 198.51.100.7 port 13540
+Nov 29 20:55:09 honeypot sshd[84980]: pam_unix(sshd:session): session closed for user root
+Nov 29 20:55:09 honeypot systemd-logind[787]: Session 3419 logged out. Waiting for processes to exit.
+Nov 29 20:55:10 honeypot systemd-logind[787]: Removed session 3419.
+Nov 29 20:55:50 honeypot sshd[85089]: Accepted publickey for root from 198.51.100.7 port 31430 ssh2: ED25519 SHA256:lLOGSBmkAlDhQipLOVkA0DFNr7ahQxyS9q0DsWy5qng
+Nov 29 20:55:50 honeypot sshd[85089]: pam_unix(sshd:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 20:55:50 honeypot systemd-logind[787]: New session 3421 of user root.
+Nov 29 20:55:50 honeypot systemd: pam_unix(systemd-user:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 20:55:52 honeypot sshd[85089]: Received disconnect from 198.51.100.7 port 31430:11: disconnected by user
+Nov 29 20:55:52 honeypot sshd[85089]: Disconnected from user root 198.51.100.7 port 31430
+Nov 29 20:55:52 honeypot sshd[85089]: pam_unix(sshd:session): session closed for user root
+Nov 29 20:55:52 honeypot systemd-logind[787]: Session 3421 logged out. Waiting for processes to exit.
+Nov 29 20:55:52 honeypot systemd-logind[787]: Removed session 3421.
+Nov 29 20:55:52 honeypot sshd[85150]: Accepted publickey for root from 198.51.100.7 port 31431 ssh2: ED25519 SHA256:lLOGSBmkAlDhQipLOVkA0DFNr7ahQxyS9q0DsWy5qng
+Nov 29 20:55:52 honeypot sshd[85150]: pam_unix(sshd:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 20:55:52 honeypot systemd-logind[787]: New session 3423 of user root.
+Nov 29 20:55:53 honeypot sshd[85150]: Received disconnect from 198.51.100.7 port 31431:11: disconnected by user
+Nov 29 20:55:53 honeypot sshd[85150]: Disconnected from user root 198.51.100.7 port 31431
+Nov 29 20:55:53 honeypot sshd[85150]: pam_unix(sshd:session): session closed for user root
+Nov 29 20:55:53 honeypot systemd-logind[787]: Session 3423 logged out. Waiting for processes to exit.
+Nov 29 20:55:53 honeypot systemd-logind[787]: Removed session 3423.
+Nov 29 20:55:54 honeypot sshd[85202]: Accepted publickey for root from 198.51.100.7 port 13541 ssh2: ED25519 SHA256:lLOGSBmkAlDhQipLOVkA0DFNr7ahQxyS9q0DsWy5qng
+Nov 29 20:55:54 honeypot sshd[85202]: pam_unix(sshd:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 20:55:54 honeypot systemd-logind[787]: New session 3424 of user root.
